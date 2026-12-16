@@ -1,0 +1,319 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080510">
+<meta name="description" content="VEXON — اكتشف عالم الأفلام والمسلسلات المصرية.">
+<title>VEXON | Movies • TV • Stars</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg:#080510;
+  --panel:#100b1b;
+  --purple:#8b2cff;
+  --light:#bd80ff;
+  --muted:#b7adc6;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);color:#fff;
+  font-family:'Cairo',sans-serif;overflow-x:hidden;
+}
+a{text-decoration:none;color:inherit}
+.container{width:min(1200px,92%);margin:auto}
+header{
+  height:78px;position:sticky;top:0;z-index:20;
+  background:#080510ed;backdrop-filter:blur(18px);
+  border-bottom:1px solid #8b2cff40;
+}
+nav{height:100%;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;font-size:30px;font-weight:900;letter-spacing:1px}
+.brand-mark{width:42px;height:42px;object-fit:contain}
+.brand-logo{width:42px;height:42px;object-fit:contain}
+.brand span{color:#a34dff}
+.navlinks{display:flex;align-items:center;gap:30px;font-size:14px;color:#ddd}
+.navlinks a:hover{color:var(--light)}
+.navlinks .active{background:linear-gradient(110deg,#7b20ed,#a33cff);padding:9px 23px;border-radius:30px}
+.menu{display:none;background:none;border:0;color:white;font-size:26px}
+.hero{
+  min-height:650px;position:relative;overflow:hidden;
+  background:
+  radial-gradient(ellipse at 78% 40%,#6720a94d,transparent 43%),
+  radial-gradient(ellipse at 10% 85%,#4d168a38,transparent 40%),
+  linear-gradient(115deg,#080510,#10091b 60%,#090512);
+}
+.hero:before{
+  content:"";position:absolute;inset:0;opacity:.18;
+  background-image:linear-gradient(transparent 96%,#a34dff 97%),
+  linear-gradient(90deg,transparent 96%,#a34dff 97%);
+  background-size:55px 55px;
+  mask-image:linear-gradient(to bottom,black,transparent);
+}
+.hero-inner{
+  min-height:650px;display:grid;grid-template-columns:1.05fr .95fr;
+  align-items:center;gap:20px;position:relative;
+}
+.hero-copy{padding:45px 0}
+.hero-logo{display:flex;align-items:center;gap:18px;margin-bottom:20px}
+.hero-logo .brand-logo{width:110px;height:110px;object-fit:contain}
+.hero-logo strong{font-size:clamp(55px,8vw,105px);line-height:1;letter-spacing:2px}
+.hero-logo strong span{color:#a34dff}
+.tagline{font-size:14px;letter-spacing:7px;color:#c79aff;margin:8px 0 25px}
+.hero h1{font-size:clamp(28px,4vw,47px);line-height:1.5;margin-bottom:15px}
+.hero h1 span{color:#a64bff}
+.hero p{color:#c5bacf;line-height:2;font-size:16px;max-width:590px}
+.actions{display:flex;gap:15px;flex-wrap:wrap;margin-top:30px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:12px;
+  padding:14px 25px;border-radius:40px;font-weight:800;
+  transition:.25s;border:1px solid transparent;cursor:pointer;
+}
+.btn:hover{transform:translateY(-4px)}
+.btn-primary{background:linear-gradient(110deg,#781ee9,#ad42ff);box-shadow:0 8px 35px #8b2cff55}
+.btn-outline{border-color:#a33cff;color:white}
+.btn-outline:hover{background:#8b2cff22}
+.hero-visual{height:570px;display:flex;align-items:center;justify-content:center;position:relative}
+.orbit{
+  position:absolute;width:480px;height:190px;border:3px solid #8b2cff99;
+  border-radius:50%;transform:rotate(-24deg);box-shadow:0 0 25px #8b2cff66;
+}
+.orbit:after{
+  content:"";position:absolute;inset:12px;border:1px dashed #d5aaff77;border-radius:50%;
+}
+.phone{
+  width:255px;height:500px;padding:13px;border-radius:38px;
+  background:linear-gradient(145deg,#55505f,#08070d 30%,#30263b);
+  border:2px solid #8e7b9f;box-shadow:0 0 55px #8b2cff77,12px 20px 50px #000;
+  transform:rotate(-8deg);position:relative;z-index:2;
+}
+.phone-screen{
+  height:100%;border-radius:27px;background:#0d0915;
+  padding:19px 12px;overflow:hidden;
+}
+.phone-top{display:flex;justify-content:space-between;align-items:center;font-weight:900;font-size:16px}
+.phone-top span{color:#a64bff}
+.phone-tabs{display:flex;gap:7px;margin:18px 0}
+.phone-tabs span{background:#21172d;border-radius:20px;padding:5px 10px;font-size:10px}
+.phone-tabs span:first-child{background:#872cff}
+.poster-main{
+  height:180px;border-radius:15px;padding:15px;display:flex;
+  flex-direction:column;justify-content:flex-end;
+  background:linear-gradient(0deg,#080510,#30104c 55%,#63348b);
+  border:1px solid #a45aff66;
+}
+.poster-main strong{font-size:23px}
+.poster-main small{color:#e3caff}
+.phone-heading{font-size:13px;font-weight:800;margin:17px 0 9px}
+.poster-row{display:flex;gap:8px}
+.mini-poster{
+  flex:1;height:90px;border-radius:9px;padding:6px;
+  display:flex;align-items:flex-end;font-size:9px;font-weight:800;
+  background:linear-gradient(145deg,#5e2b80,#21102e 70%);
+  border:1px solid #ffffff20;
+}
+.mini-poster:nth-child(2){background:linear-gradient(145deg,#a05249,#25101c)}
+.mini-poster:nth-child(3){background:linear-gradient(145deg,#345a72,#111827)}
+.phone-bottom{display:flex;justify-content:space-around;margin-top:20px;color:#b88aff;font-size:10px}
+.film-strip{
+  position:absolute;left:-100px;bottom:20px;width:600px;height:55px;
+  border-top:8px dashed #a34dff55;border-bottom:8px dashed #a34dff55;
+  transform:rotate(-13deg);opacity:.55;
+}
+.features-section{padding:65px 0 75px;background:linear-gradient(#0c0714,#090510)}
+.section-title{text-align:center;font-size:32px;font-weight:900;margin-bottom:12px}
+.section-title span{color:#a34dff}
+.section-sub{text-align:center;color:var(--muted);margin-bottom:38px}
+.feature-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:13px}
+.feature{
+  text-align:center;padding:23px 12px;border-radius:20px;
+  border:1px solid #9d4aff45;background:linear-gradient(145deg,#171025,#0d0915);
+  transition:.3s;
+}
+.feature:hover{transform:translateY(-7px);border-color:#bd80ff;box-shadow:0 8px 30px #8b2cff22}
+.feature-icon{font-size:30px;color:#b36aff;margin-bottom:12px}
+.feature h3{font-size:15px;margin-bottom:7px}
+.feature p{font-size:12px;color:#aaa0b6;line-height:1.8}
+.about{padding:65px 0;background:#0c0814}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.about-art{
+  min-height:250px;border-radius:22px;
+  background:radial-gradient(circle at 50% 50%,#8b2cff66,transparent 60%),#120b20;
+  border:1px solid #8b2cff55;display:flex;align-items:center;justify-content:center;
+  font-size:95px;
+}
+.about-copy h2{font-size:30px;margin-bottom:15px}
+.about-copy p{color:#b9afc5;line-height:2}
+.checks{margin-top:20px;display:grid;gap:12px;color:#e8d9fa}
+.checks span:before{content:"✓";color:#a34dff;font-weight:900;margin-left:10px}
+.download-section{padding:70px 0;text-align:center}
+.download-box{
+  border:1px solid #a34dff66;border-radius:25px;padding:48px 20px;
+  background:radial-gradient(ellipse at center,#6120a53d,transparent 70%),#100a19;
+}
+.download-box p{color:#b9afc5;line-height:2;margin:12px auto 25px;max-width:600px}
+.download-note{font-size:12px;color:#c6a0ff;margin-top:14px}
+footer{border-top:1px solid #8b2cff44;padding:25px 0;background:#07040d}
+.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.footer-links{display:flex;gap:22px;color:#c4b9ce;font-size:13px}
+.footer-links a:hover{color:#b36aff}
+.copyright{font-size:12px;color:#8f849b}
+@media(max-width:900px){
+  .hero-inner{grid-template-columns:1fr;text-align:center;padding:40px 0}
+  .hero-copy{padding:15px 0}
+  .hero-logo,.actions{justify-content:center}
+  .hero p{margin:auto}
+  .hero-visual{height:510px}
+  .feature-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:600px){
+  header{height:68px}
+  .brand{font-size:23px}
+  .brand-mark{width:34px;height:34px}
+  .navlinks{display:none}
+  .menu{display:block}
+  .hero-logo .brand-logo{width:70px;height:70px;object-fit:contain}
+  .hero-logo strong{font-size:55px}
+  .tagline{font-size:10px;letter-spacing:4px}
+  .hero h1{font-size:29px}
+  .hero p{font-size:14px}
+  .btn{padding:12px 18px;font-size:13px}
+  .hero-visual{height:450px}
+  .phone{transform:scale(.83) rotate(-8deg)}
+  .orbit{width:340px}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .section-title{font-size:25px}
+  .about-grid{grid-template-columns:1fr}
+  .about-art{min-height:180px}
+  .footer-inner{justify-content:center;text-align:center}
+}
+</style>
+  <link rel="icon" type="image/png" href="vexon-icon.png">
+</head>
+
+<body>
+<header>
+  <nav class="container">
+    <a class="brand" href="#home">
+      <img class="brand-logo" src="vexon-icon.png" alt="VEXON">
+      VEXON<span>.</span>
+    </a>
+    <div class="navlinks">
+      <a class="active" href="#home">الرئيسية</a>
+      <a href="#features">المميزات</a>
+      <a href="#download">تحميل التطبيق</a>
+      <a href="#about">عن VEXON</a>
+<a href="articles.html">المقالات</a>
+    </div>
+    <a class="menu" href="#features" aria-label="القائمة">☰</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <div class="hero-logo">
+       <img class="brand-logo" src="vexon-icon.png" alt="VEXON">
+      </div>
+      <div class="tagline">MOVIES • TV • STARS</div>
+      <h1>عالم الترفيه يبدأ من <span>VEXON</span></h1>
+      <p>اكتشف الأفلام والمسلسلات المصرية، وتعرّف على نجومك المفضلين. تجربة اكتشاف سينمائية تجمع كل ما تحبه في مكان واحد.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#download">⬇ تحميل التطبيق الآن</a>
+        <a class="btn btn-outline" href="#features">▶ اكتشف المميزات</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="orbit"></div>
+      <div class="film-strip"></div>
+      <div class="phone">
+        <div class="phone-screen">
+          <div class="phone-top">◀ <span>VEXON</span>⌕</div>
+          <div class="phone-tabs"><span>أفلام</span><span>مسلسلات</span><span>الممثلون</span></div>
+          <div class="poster-main">
+            <small>اختيارات VEXON</small>
+            <strong>اكتشف عالم السينما</strong>
+            <small>أفلام ومسلسلات ونجوم</small>
+          </div>
+          <div class="phone-heading">أحدث الأفلام</div>
+          <div class="poster-row">
+            <div class="mini-poster">أفلام</div>
+            <div class="mini-poster">دراما</div>
+            <div class="mini-poster">كوميديا</div>
+          </div>
+          <div class="phone-heading">مسلسلات مميزة</div>
+          <div class="poster-row">
+            <div class="mini-poster">مسلسلات</div>
+            <div class="mini-poster">نجوم</div>
+            <div class="mini-poster">المزيد</div>
+          </div>
+          <div class="phone-bottom"><span>⌂ الرئيسية</span><span>▣ مسلسلات</span><span>☆ المفضلة</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="features-section" id="features">
+  <div class="container">
+    <h2 class="section-title">كل ما تحتاجه في <span>مكان واحد</span></h2>
+    <p class="section-sub">اكتشف تجربة VEXON ومميزاتها.</p>
+    <div class="feature-grid">
+      <article class="feature"><div class="feature-icon">⚡</div><h3>أداء سريع</h3><p>تصفح سلس وتجربة استخدام مريحة.</p></article>
+      <article class="feature"><div class="feature-icon">♥</div><h3>المفضلة</h3><p>احتفظ بالأعمال التي تحبها.</p></article>
+      <article class="feature"><div class="feature-icon">⌕</div><h3>بحث سهل</h3><p>اعثر على ما تريد بسرعة.</p></article>
+      <article class="feature"><div class="feature-icon">▣</div><h3>الأفلام</h3><p>اكتشف الأفلام وتفاصيلها.</p></article>
+      <article class="feature"><div class="feature-icon">♟</div><h3>نجوم الشاشة</h3><p>تعرّف على الممثلين وأعمالهم.</p></article>
+      <article class="feature"><div class="feature-icon">✦</div><h3>تصميم عصري</h3><p>واجهة أنيقة وسهلة الاستخدام.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-art">🎬</div>
+    <div class="about-copy">
+      <h2>لماذا تختار <span style="color:#a34dff">VEXON؟</span></h2>
+      <p>VEXON مشروع هدفه تقديم تجربة مميزة لاكتشاف الأفلام والمسلسلات المصرية والتعرّف على نجوم الشاشة.</p>
+      <div class="checks">
+        <span>محتوى مصري للاكتشاف</span>
+        <span>واجهة سهلة الاستخدام</span>
+        <span>قائمة للمفضلة وسجل للمشاهدة</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="download-section" id="download">
+  <div class="container">
+    <div class="download-box">
+      <h2 class="section-title">جاهز لاكتشاف <span>VEXON؟</span></h2>
+      <p>حمّل التطبيق واستمتع بتجربة اكتشاف الأفلام والمسلسلات والنجوم في مكان واحد.</p>
+     <a class="btn btn-primary" href="https://github.com/VEXON-TV/vexon-website/releases/download/v1.0.0/VEXON-1.0.0.apk">⬇ تحميل VEXON مجانًا</a>
+     <div class="download-note">الإصدار الأول من VEXON متاح الآن للتحميل مجانًا.</div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+   <a class="brand" href="#home">
+  <img class="brand-logo" src="vexon-icon.png" alt="VEXON">
+</a>
+    <div class="footer-links">
+     <a href="https://dreamelking-adam.github.io/vexon-privacy-policy/">سياسة الخصوصية</a>
+      <a href="#about">عن التطبيق</a>
+      <a href="mailto:">تواصل معنا</a>
+    </div>
+    <div class="copyright">© 2026 VEXON. جميع الحقوق محفوظة.</div>
+  </div>
+</footer>
+</body>
+</html>

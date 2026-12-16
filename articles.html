@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080510">
+<meta name="description" content="مدونة VEXON: اكتشف عالم السينما والأفلام والمسلسلات، واقرأ أدلة ومقالات لعشاق الترفيه.">
+<title>مدونة VEXON | اكتشف عالم السينما</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:#080510;color:#fff;font-family:Cairo,sans-serif;line-height:1.8}
+a{color:inherit;text-decoration:none}
+.container{width:min(1120px,92%);margin:auto}
+
+header{
+position:sticky;top:0;z-index:10;
+background:#080510ee;backdrop-filter:blur(14px);
+border-bottom:1px solid #8b2cff44;padding:16px 0
+}
+nav{display:flex;justify-content:space-between;align-items:center;gap:15px}
+.logo{font-size:27px;font-weight:900;letter-spacing:2px}
+.logo span{color:#a34dff}
+nav a:last-child{color:#c18aff;font-size:14px}
+
+.hero{
+text-align:center;padding:95px 15px 80px;
+background:radial-gradient(ellipse at center,#6620a644,transparent 70%)
+}
+.tag{color:#c18aff;font-size:12px;letter-spacing:4px;font-weight:800}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.4;margin:18px 0}
+h1 span,.section-title span{color:#a34dff}
+.hero p{color:#b8aec5;max-width:680px;margin:auto;line-height:2.1;font-size:15px}
+
+.section{padding:55px 0}
+.section-title{font-size:28px;margin-bottom:12px}
+.section-subtitle{color:#a99fb5;margin-bottom:30px;font-size:14px}
+
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.article{
+background:#120c1e;border:1px solid #8b2cff40;
+border-radius:20px;overflow:hidden;transition:.25s
+}
+.article:hover{transform:translateY(-6px);border-color:#b36aff}
+.art-image{
+height:175px;display:grid;place-items:center;font-size:58px;
+background:radial-gradient(circle at 50% 40%,#7630b5,#171020 75%)
+}
+.art-body{padding:23px}
+.art-body small{color:#bd80ff;font-weight:700}
+.art-body h3{font-size:19px;margin:10px 0}
+.art-body p{font-size:13px;color:#aaa0b6;line-height:2}
+.read{
+display:inline-block;margin-top:17px;color:#c18aff;
+font-size:13px;font-weight:800
+}
+.read:hover{color:#fff}
+
+.article-content{
+background:linear-gradient(145deg,#130c20,#0e0917);
+border:1px solid #8b2cff35;border-radius:20px;
+padding:clamp(22px,4vw,40px);margin-top:28px
+}
+.article-content h2{font-size:25px;margin-bottom:18px}
+.article-content h2 span{color:#a34dff}
+.article-content h3{font-size:18px;margin:25px 0 8px;color:#d7baff}
+.article-content p{color:#c2b8ce;line-height:2.2;font-size:15px;margin-bottom:14px}
+.article-content ul{padding-right:22px;color:#c2b8ce;line-height:2.2}
+.article-content li{margin-bottom:7px}
+.article-meta{color:#9d8eae;font-size:12px;margin-bottom:15px}
+
+.back-top{
+display:inline-block;margin-top:22px;color:#c18aff;font-size:13px
+}
+footer{
+border-top:1px solid #8b2cff44;padding:30px 15px;
+text-align:center;color:#958ba2;font-size:13px
+}
+footer a{color:#bd80ff}
+
+@media(max-width:800px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){
+.grid{grid-template-columns:1fr}
+.hero{padding:70px 15px}
+.section{padding:38px 0}
+nav a:last-child{font-size:12px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav class="container">
+<a class="logo" href="./index.html">VEXON<span>.</span></a>
+<a href="./index.html">← العودة للرئيسية</a>
+</nav>
+</header>
+
+<main>
+
+<section class="hero">
+<div class="tag">VEXON MAGAZINE</div>
+<h1>اكتشف عالم السينما <span>بطريقة مختلفة</span></h1>
+<p>
+مرحبًا بك في مدونة VEXON، مساحتك لاكتشاف عالم الأفلام والمسلسلات.
+اقرأ أدلة سينمائية، وتعرّف على أنواع الأعمال الفنية ومراحل صناعة الأفلام.
+</p>
+</section>
+
+<section class="section container" id="articles">
+<h2 class="section-title">أحدث <span>المقالات</span></h2>
+<p class="section-subtitle">محتوى لعشاق الأفلام والمسلسلات وكل ما يتعلق بعالم الترفيه.</p>
+
+<div class="grid">
+
+<article class="article">
+<div class="art-image">🎬</div>
+<div class="art-body">
+<small>دليل سينمائي</small>
+<h3>كيف تختار فيلمًا مناسبًا لك؟</h3>
+<p>تعرف على أنواع الأفلام والعوامل التي تساعدك في اختيار تجربة مشاهدة تناسب اهتماماتك.</p>
+<a class="read" href="#guide1">اقرأ المقال ←</a>
+</div>
+</article>
+
+<article class="article">
+<div class="art-image">📺</div>
+<div class="art-body">
+<small>الدراما المصرية</small>
+<h3>رحلة في عالم المسلسلات المصرية</h3>
+<p>نظرة على تنوع الدراما المصرية وأنواع القصص والشخصيات التي تقدمها.</p>
+<a class="read" href="#guide2">اقرأ المقال ←</a>
+</div>
+</article>
+
+<article class="article">
+<div class="art-image">⭐</div>
+<div class="art-body">
+<small>صناعة السينما</small>
+<h3>كيف يُصنع الفيلم السينمائي؟</h3>
+<p>اكتشف المراحل المختلفة التي تمر بها صناعة الفيلم من الفكرة إلى الشاشة.</p>
+<a class="read" href="#guide3">اقرأ المقال ←</a>
+</div>
+</article>
+
+</div>
+</section>
+
+<section class="section container" id="guide1">
+<div class="article-content">
+<div class="article-meta">دليل سينمائي · VEXON MAGAZINE</div>
+<h2>كيف تختار فيلمًا <span>مناسبًا لك؟</span></h2>
+
+<p>
+اختيار فيلم لمشاهدته قد يبدو أمرًا بسيطًا، لكنه يصبح أكثر متعة عندما تعرف نوع التجربة التي تبحث عنها. فهناك أفلام تقدم الضحك والمرح، وأخرى تركز على القصص الإنسانية، بينما تعتمد أعمال التشويق والغموض على الألغاز وتطور الأحداث.
+</p>
+
+<h3>1. ابدأ بتحديد النوع السينمائي</h3>
+<p>
+تختلف أنواع الأفلام في أسلوبها وأهدافها. الكوميديا مناسبة لمن يبحث عن تجربة خفيفة، والدراما تهتم بالشخصيات والعلاقات الإنسانية، أما المغامرة والخيال العلمي فيقدمان عوالم وأفكارًا مختلفة. لا يوجد نوع أفضل للجميع؛ الاختيار يعتمد على ذوق المشاهد.
+</p>
+
+<h3>2. اقرأ ملخص القصة</h3>
+<p>
+يساعدك ملخص الفيلم على تكوين فكرة أولية عن موضوعه دون الحاجة إلى معرفة تفاصيل الأحداث. حاول قراءة وصف قصير للعمل، وتجنب الملخصات التي تكشف المفاجآت الأساسية أو نهاية القصة.
+</p>
+
+<h3>3. تعرف على فريق العمل</h3>
+<p>
+قد يكون الممثل أو المخرج الذي أعجبك في عمل سابق سببًا جيدًا لاكتشاف فيلم جديد. كما أن متابعة أعمال كاتب سيناريو معين قد تساعدك على العثور على قصص تتناسب مع اهتماماتك.
+</p>
+
+<h3>4. استخدم التصنيفات والتقييمات بحكمة</h3>
+<p>
+التصنيف العمري يوضح مدى ملاءمة المحتوى لفئات المشاهدين، بينما تعطي التقييمات انطباعًا عامًا عن آراء الجمهور. لكن التقييم وحده لا يحدد ما إذا كان الفيلم مناسبًا لذوقك.
+</p>
+
+<p>
+في النهاية، أفضل طريقة لاكتشاف فيلم جيد هي الجمع بين معرفة النوع وقراءة القصة والتعرف على فريق العمل، ثم اختيار ما يثير اهتمامك بالفعل.
+</p>
+<a class="back-top" href="#articles">العودة إلى المقالات ↑</a>
+</div>
+</section>
+
+<section class="section container" id="guide2">
+<div class="article-content">
+<div class="article-meta">الدراما المصرية · VEXON MAGAZINE</div>
+<h2>رحلة في عالم <span>المسلسلات المصرية</span></h2>
+
+<p>
+تحتل الدراما المصرية مكانة مهمة في عالم التلفزيون العربي، وتتميز بتنوع موضوعاتها وشخصياتها. فمن القصص الاجتماعية التي تناقش تفاصيل الحياة اليومية، إلى الكوميديا والتاريخ والتشويق، يجد المشاهد أنماطًا مختلفة من الحكايات.
+</p>
+
+<h3>الدراما الاجتماعية</h3>
+<p>
+تهتم الدراما الاجتماعية بالعلاقات بين أفراد الأسرة والمجتمع، وتتناول موضوعات مثل الصداقة والعمل والطموحات والتغيرات التي يمر بها الإنسان. ويعتمد هذا النوع غالبًا على تطور الشخصيات وتفاعلها مع المواقف المختلفة.
+</p>
+
+<h3>الكوميديا</h3>
+<p>
+تستخدم الأعمال الكوميدية المواقف والشخصيات والحوار لصناعة تجربة ممتعة. وقد تعتمد على كوميديا الموقف أو المفارقات أو الشخصيات ذات الطباع المميزة.
+</p>
+
+<h3>التاريخ والتشويق</h3>
+<p>
+تقدم المسلسلات التاريخية عوالم مستوحاة من فترات وأحداث سابقة، بينما تعتمد أعمال التشويق على الأسئلة والأسرار وتطور الأحداث تدريجيًا. ولكل نوع أسلوبه الخاص في جذب انتباه المشاهد.
+</p>
+
+<h3>كيف تختار مسلسلًا جديدًا؟</h3>
+<p>
+قبل البدء في مسلسل، يمكنك قراءة ملخص القصة ومعرفة عدد الحلقات والمواسم والتصنيف الفني. كما يفيد التعرف على الممثلين والمخرج والكاتب في تكوين فكرة عن طبيعة العمل.
+</p>
+
+<p>
+تظل قوة المسلسل مرتبطة بقدرته على تقديم قصة متماسكة وشخصيات مقنعة وتجربة تترك أثرًا لدى الجمهور، وليس فقط بعدد حلقاته أو شهرته.
+</p>
+<a class="back-top" href="#articles">العودة إلى المقالات ↑</a>
+</div>
+</section>
+
+<section class="section container" id="guide3">
+<div class="article-content">
+<div class="article-meta">صناعة السينما · VEXON MAGAZINE</div>
+<h2>كيف يُصنع <span>الفيلم السينمائي؟</span></h2>
+
+<p>
+الفيلم السينمائي نتيجة عمل جماعي يشارك فيه كتّاب ومخرجون وممثلون وفنيون ومتخصصون في مجالات متعددة. ولا تبدأ صناعة الفيلم بالكاميرا، بل تبدأ عادة بفكرة تتحول تدريجيًا إلى قصة قابلة للتنفيذ.
+</p>
+
+<h3>1. تطوير الفكرة وكتابة السيناريو</h3>
+<p>
+تبدأ العملية بفكرة أو موضوع، ثم يعمل الكاتب على تطوير الشخصيات والأحداث والحوار. ويصبح السيناريو مرجعًا أساسيًا لفريق العمل أثناء التحضير والتصوير.
+</p>
+
+<h3>2. مرحلة التحضير</h3>
+<p>
+في هذه المرحلة يتم التخطيط للتصوير، واختيار الممثلين ومواقع التصوير، وتجهيز الملابس والديكورات، ووضع جدول مناسب لتنفيذ المشاهد. ويساعد التحضير الجيد على تنظيم العمل وتقليل المشكلات أثناء الإنتاج.
+</p>
+
+<h3>3. التصوير والإنتاج</h3>
+<p>
+تتحول الكلمات المكتوبة إلى مشاهد مصورة. يعمل المخرج مع الممثلين ومدير التصوير وبقية الفريق لتقديم المشاهد بالشكل الذي يخدم القصة والرؤية الفنية للفيلم.
+</p>
+
+<h3>4. المونتاج وما بعد الإنتاج</h3>
+<p>
+بعد انتهاء التصوير، يتم اختيار اللقطات وترتيبها في تسلسل متكامل. وتضاف المؤثرات الصوتية والموسيقى والمعالجة البصرية عند الحاجة، ثم تتم مراجعة النسخة النهائية.
+</p>
+
+<h3>5. العرض والتوزيع</h3>
+<p>
+بعد اكتمال الفيلم، يتم تجهيزه للعرض من خلال الوسيلة المناسبة، سواء في دور السينما أو عبر منصات العرض المختلفة وفق حقوق التوزيع المتاحة.
+</p>
+
+<p>
+كل مرحلة من هذه المراحل تساهم في بناء التجربة السينمائية النهائية. ولهذا فإن مشاهدة الفيلم من زاوية صناعة العمل تكشف حجم الجهد والتعاون وراء الشاشة.
+</p>
+<a class="back-top" href="#articles">العودة إلى المقالات ↑</a>
+</div>
+</section>
+
+</main>
+
+<footer>
+© 2026 VEXON — جميع الحقوق محفوظة
+<br><br>
+<a href="./index.html">العودة إلى الموقع الرئيسي</a>
+</footer>
+
+</body>
+</html>
+
